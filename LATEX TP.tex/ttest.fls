@@ -1,0 +1,22 @@
+PWD c:\Users\ibrah\Desktop\PYTHON\LATEX TP.tex
+INPUT C:\Users\ibrah\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
+INPUT c:\Users\ibrah\Desktop\PYTHON\LATEX TP.tex\ttest.tex
+OUTPUT ttest.log
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\base\size10.clo
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\base\size10.clo
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\base\size10.clo
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\l3kernel\l3backend-pdftex.def
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\tex\latex\l3kernel\l3backend-pdftex.def
+INPUT .\ttest.aux
+INPUT .\ttest.aux
+INPUT ttest.aux
+OUTPUT ttest.aux
+OUTPUT ttest.pdf
+INPUT C:\Users\ibrah\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
+INPUT ttest.aux
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmex10.pfb
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmex10.pfb
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
+INPUT C:\Users\ibrah\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
