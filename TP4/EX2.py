@@ -1,16 +1,6 @@
-f=[72, 75, 80, 78, 85, 90, 76, 82]
-print(f)
-f.append(99)
-print(f)
-f.sort()
-print(f)
-f.sort(reverse=True)
-print(f)
-f.count(80)
-print(f.count(80))
-f.index(90)
-print(f.index(90))
-Z=[f[i] for i in range(len(f)) if f[i] > 80]
-print(Z)
-E=sum(f)/len(f)
-print(E)
+
+print("===== Table de multiplication =====")
+for i in range(1, 6):                   
+    for j in range(1, 6):               
+        print(i * j, end="\t")         
+    print()                             

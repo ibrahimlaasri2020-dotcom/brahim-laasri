@@ -1,32 +1,20 @@
-print("="*60)    
 
- 
-eq=["ECG", "IRM", "Scanner", "Echographe", "Moniteur multiparamétrique"]
-#1
-print(eq)
-#2
-eq.append("Défibrillateur")
-print(eq)
-#3
-eq.remove("Scanner")
-print(eq)
-#4
-e.index("ECG")
-if "ECG" in eq:
-	print(True)
+print()
+print("===== Compression =====")
+chaine = input("Entrer une chaîne : ")
+
+if len(chaine) == 0:
+    print("La chaîne est vide")
 else:
-	print(False)
+    resultat = ""
+    compteur = 1
+    for i in range(1, len(chaine)):
+        if chaine[i] == chaine[i - 1]:      
+            compteur = compteur + 1
+        else:                               
+            resultat = resultat + chaine[i - 1] + str(compteur)
+            compteur = 1
+    
+    resultat = resultat + chaine[len(chaine) - 1] + str(compteur)
 
-#5
-for i in range(len(eq)):
-	if len(eq[i]) > 8:
-		print(eq[i])
-
-#6
-print(len(eq))
-#7
-eq2=eq.copy()
-print(eq)
-#8
-print(eq)
-print(eq2)
+    print("Chaîne compressée :", resultat)
